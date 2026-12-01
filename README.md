@@ -70,6 +70,8 @@ OpenRC with service management, logs, upgrade, and rollback.
 
 ## Agent 离线升级包
 
+面板的「升级全部 Agent」支持自动使用这个包。运行 v2.0.16 及以上版本的 Agent 从 GitHub 下载超时时，会从已配置的 HTTPS 面板获取批次指定版本的离线包，在本机验签后安装。首次从 v2.0.15 过渡时，旧 Agent 仍需先从 GitHub 取得新版的小型签名安装器和校验文件，随后下载二进制时即可自动切换。
+
 从 **v2.0.11** 开始，每次正式 Agent 发布都自动生成离线升级包，并同时上传版本发行和 `corade-latest`。一个包包含 **Linux amd64 与 arm64** 的 Agent、CLI、原始发行签名、升级及回退脚本和中文说明。
 
 | 下载 | 最新版固定链接 |
